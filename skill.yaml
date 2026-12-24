@@ -1,0 +1,5 @@
+name: "periodic_task_offload"
+title: "定期タスク管理の引き剥がし"
+description: "Muse の定期タスク管理をプラットフォームの cron／ポーリングから引き剥がし、外部スケジューラ（Cloudflare Workers Cron Triggers 等）のキックと機械処理へ移す手順の正本。門番形の位置づけ、ポーリング基本廃止の設計方針、4分類と機械化の判定基準 C1〜C8、定期タスクのコンテキスト分離（文脈の正本はチャット、メモリの3節構造、書き手の単一化、再開手順、報告済みキーの重複抑止、保持の適用判定）、トークン節約（再読み込み排除、射影、機械処理への寄せ）とタスク精度向上の作法を含む。定期タスクの新設・移行・設計の場面で読む。"
+category: "Work and knowledge"
+include_in_prompt: true
